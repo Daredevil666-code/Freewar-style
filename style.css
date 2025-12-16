@@ -1,0 +1,63 @@
+/* ===== GRUNDLAYOUT ===== */
+body {
+    background-image: url("https://variety.com/wp-content/uploads/2023/09/TCDBUTH_FE035.jpg?w=1000&h=563&crop=1");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-color: #000;
+    color: #e6e6e6;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== HAUPTCONTAINER & TABELLEN ===== */
+table, td, div {
+    background-color: rgba(10, 10, 10, 0.72) !important;
+    color: #e6e6e6 !important;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: #f5c97a !important;
+    text-decoration: none;
+}
+a:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 5px #f5c97a;
+}
+
+/* ===== CHAT ===== */
+.chattext {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* ===== KAMPF HERVORHEBEN ===== */
+.fighttext, .fightreport {
+    background-color: rgba(120, 0, 0, 0.35) !important;
+    border: 1px solid rgba(255, 80, 80, 0.6);
+    padding: 4px;
+}
+
+/* ===== INVENTAR ===== */
+.inventory {
+    background-color: rgba(0, 60, 90, 0.35) !important;
+    border: 1px solid rgba(120, 200, 255, 0.6);
+}
+
+/* ===== INPUTS ===== */
+input, select, textarea {
+    background-color: #111;
+    color: #eee;
+    border: 1px solid #444;
+}
+
+/* ===== SCROLLBAR (optional) ===== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-thumb {
+    background: #444;
+}
+::-webkit-scrollbar-track {
+    background: #111;
+}
